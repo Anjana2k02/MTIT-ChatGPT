@@ -7,7 +7,7 @@ export default function MainLayout() {
     return (
         <div className="app-shell">
             <header className="app-header">
-                <div className="brand">MTIT Auth</div>
+                <div className="brand">Vehical Rapair System - ChatGPT</div>
                 <nav className="nav-links">
                     <NavLink to="/" className="nav-link">Home</NavLink>
                     {isAuthenticated ? (
